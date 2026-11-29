@@ -4111,6 +4111,14 @@
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8481528.png"
  },
+ "8481529": {
+  "name": "Trent Miner",
+  "position": "G",
+  "teams": [
+   "COL"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8481529.png"
+ },
  "8481532": {
   "name": "Alex Turcotte",
   "position": "C",
@@ -5123,6 +5131,14 @@
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8482516.png"
  },
+ "8482518": {
+  "name": "Lucas Mercuri",
+  "position": "C",
+  "teams": [
+   "TBL"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482518.png"
+ },
  "8482525": {
   "name": "Ryan Tverberg",
   "position": "C",
@@ -5993,9 +6009,10 @@
   "name": "Clay Stevenson",
   "position": "G",
   "teams": [
-   "WPG"
+   "WPG",
+   "WSH"
   ],
-  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8483532.png"
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8483532.png"
  },
  "8483546": {
   "name": "Marshall Rifai",
@@ -6060,6 +6077,14 @@
    "CGY"
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8483609.png"
+ },
+ "8483668": {
+  "name": "Nikke Kokko",
+  "position": "G",
+  "teams": [
+   "SEA"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SEA/8483668.png"
  },
  "8483675": {
   "name": "Kenny Connors",
@@ -6974,6 +6999,14 @@
    "CHI"
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8485554.png"
+ },
+ "8485594": {
+  "name": "Yegor Borikov",
+  "position": "R",
+  "teams": [
+   "UTA"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8485594.png"
  },
  "8485702": {
   "name": "Maxim Shabanov",
