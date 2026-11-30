@@ -143,6 +143,7 @@ BOS,8477956,David Pastrnak,8478401,Pavel Zacha,1,1,2
 BOS,8478401,Pavel Zacha,8477496,Elias Lindholm,1,1,2
 BOS,8479325,Charlie McAvoy,8477496,Elias Lindholm,1,1,2
 BOS,8479987,Morgan Geekie,8477956,David Pastrnak,1,1,2
+BOS,8479987,Morgan Geekie,8478401,Pavel Zacha,1,1,2
 CAR,8478427,Sebastian Aho,8482809,Jackson Blake,1,1,2
 CAR,8482809,Jackson Blake,8478427,Sebastian Aho,1,1,2
 CGY,8480028,Morgan Frost,8480797,Joel Farabee,1,1,2
@@ -231,6 +232,7 @@ BOS,8477496,Elias Lindholm,8477956,David Pastrnak,1,0,1
 BOS,8477496,Elias Lindholm,8478401,Pavel Zacha,1,0,1
 BOS,8477956,David Pastrnak,8477496,Elias Lindholm,1,0,1
 BOS,8477956,David Pastrnak,8483489,Fraser Minten,1,0,1
+BOS,8482175,JJ Peterka,8479987,Morgan Geekie,1,0,1
 BOS,8482175,JJ Peterka,8483489,Fraser Minten,1,0,1
 BOS,8482511,Mason Lohrei,8479999,Casey Mittelstadt,1,0,1
 BOS,8483017,Frederic Brunet,8477956,David Pastrnak,1,0,1
@@ -270,6 +272,7 @@ CHI,8476882,Teuvo Teravainen,8483493,Frank Nazar,1,0,1
 CHI,8477987,Ryan Donato,8478233,Andrew Mangiapane,1,0,1
 CHI,8483493,Frank Nazar,8483506,Sam Rinzel,1,0,1
 CHI,8483506,Sam Rinzel,8474141,Patrick Kane,1,0,1
+CHI,8483506,Sam Rinzel,8476882,Teuvo Teravainen,1,0,1
 CHI,8483506,Sam Rinzel,8477479,Tyler Bertuzzi,1,0,1
 CHI,8483506,Sam Rinzel,8484390,Roman Kantserov,1,0,1
 CHI,8484144,Connor Bedard,8483493,Frank Nazar,1,0,1
@@ -475,11 +478,12 @@ ANA,8485400,Roger McQueen,8483482,Tristan Luneau,0,1,1
 BOS,8476854,Hampus Lindholm,8477956,David Pastrnak,0,1,1
 BOS,8477956,David Pastrnak,8483017,Frederic Brunet,0,1,1
 BOS,8478401,Pavel Zacha,8477956,David Pastrnak,0,1,1
+BOS,8479325,Charlie McAvoy,8479987,Morgan Geekie,0,1,1
 BOS,8479987,Morgan Geekie,8477496,Elias Lindholm,0,1,1
-BOS,8479987,Morgan Geekie,8478401,Pavel Zacha,0,1,1
 BOS,8479987,Morgan Geekie,8483489,Fraser Minten,0,1,1
 BOS,8479999,Casey Mittelstadt,8483489,Fraser Minten,0,1,1
 BOS,8482175,JJ Peterka,8479999,Casey Mittelstadt,0,1,1
+BOS,8482511,Mason Lohrei,8478401,Pavel Zacha,0,1,1
 BUF,8479420,Tage Thompson,8483500,Noah Ostlund,0,1,1
 BUF,8480064,Josh Norris,8482659,Josh Doan,0,1,1
 BUF,8482097,Jack Quinn,8483500,Noah Ostlund,0,1,1
@@ -516,6 +520,7 @@ CHI,8476882,Teuvo Teravainen,8484390,Roman Kantserov,0,1,1
 CHI,8477479,Tyler Bertuzzi,8484144,Connor Bedard,0,1,1
 CHI,8481524,Bowen Byram,8484390,Roman Kantserov,0,1,1
 CHI,8483493,Frank Nazar,8474141,Patrick Kane,0,1,1
+CHI,8483493,Frank Nazar,8476882,Teuvo Teravainen,0,1,1
 CHI,8483493,Frank Nazar,8484390,Roman Kantserov,0,1,1
 CHI,8483506,Sam Rinzel,8484144,Connor Bedard,0,1,1
 CHI,8484144,Connor Bedard,8485391,Anton Frondell,0,1,1
