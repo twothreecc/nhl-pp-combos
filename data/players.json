@@ -4995,6 +4995,14 @@
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482201.png"
  },
+ "8482213": {
+  "name": "Riley Duran",
+  "position": "C",
+  "teams": [
+   "BOS"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8482213.png"
+ },
  "8482221": {
   "name": "Devon Levi",
   "position": "G",
@@ -5796,6 +5804,14 @@
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8483466.png"
  },
+ "8483467": {
+  "name": "Kirill Kudryavtsev",
+  "position": "D",
+  "teams": [
+   "VAN"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483467.png"
+ },
  "8483468": {
   "name": "Jiri Kulich",
   "position": "C",
@@ -5827,6 +5843,14 @@
    "MIN"
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8483478.png"
+ },
+ "8483481": {
+  "name": "Cam Lund",
+  "position": "C",
+  "teams": [
+   "SJS"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8483481.png"
  },
  "8483482": {
   "name": "Tristan Luneau",
