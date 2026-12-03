@@ -9,16 +9,16 @@ NSH,5,8474564;8474600;8475158;8476539;8476887,Steven Stamkos; Roman Josi; Ryan O
 CGY,5,8480028;8480797;8482679;8484768;8484860,Morgan Frost; Joel Farabee; Matt Coronato; Zayne Parekh; Matvei Gridin,10,62.6,9.58
 BOS,5,8477496;8477956;8478401;8479325;8479987,Elias Lindholm; David Pastrnak; Pavel Zacha; Charlie McAvoy; Morgan Geekie,9,51.2,10.54
 VGK,5,8475913;8476881;8478109;8478403;8478483,Mark Stone; Tomas Hertl; Victor Olofsson; Jack Eichel; Mitch Marner,9,39.3,13.73
-WPG,5,8476460;8477504;8478398;8480014;8482149,Mark Scheifele; Josh Morrissey; Kyle Connor; Gabriel Vilardi; Cole Perfetti,9,32.8,16.45
+WPG,5,8476460;8477504;8478398;8480014;8482149,Mark Scheifele; Josh Morrissey; Kyle Connor; Gabriel Vilardi; Cole Perfetti,9,36.4,14.86
 TOR,5,8477939;8478178;8479318;8480893;8486067,William Nylander; Darren Raddysh; Auston Matthews; Kirill Marchenko; Gavin McKenna,9,22.6,23.84
 BUF,5,8479420;8480839;8482097;8483500;8484145,Tage Thompson; Rasmus Dahlin; Jack Quinn; Noah Ostlund; Zach Benson,7,48.1,8.73
 VGK,5,8475913;8476881;8478403;8478483;8484803,Mark Stone; Tomas Hertl; Jack Eichel; Mitch Marner; Trevor Connelly,7,37.6,11.16
+STL,5,8480023;8481598;8482089;8482745;8483516,Robert Thomas; Philip Broberg; Jake Neighbours; Mason McTavish; Jimmy Snuggerud,7,30.3,13.86
 EDM,5,8477934;8477953;8478402;8480803;8481617,Leon Draisaitl; Kasperi Kapanen; Connor McDavid; Evan Bouchard; Vasily Podkolzin,7,28.2,14.87
 WSH,5,8477949;8479400;8484186;8484873;8484999,Alex Tuch; Pierre-Luc Dubois; Ryan Leonard; Cole Hutson; Ilya Protas,7,27.2,15.47
 CBJ,5,8475745;8478460;8482660;8482720;8484166,Charlie Coyle; Zach Werenski; Kent Johnson; Matthew Knies; Adam Fantilli,6,61.0,5.9
 DAL,5,8478420;8478449;8480027;8480036;8482740,Mikko Rantanen; Roope Hintz; Jason Robertson; Miro Heiskanen; Wyatt Johnston,6,53.9,6.68
 EDM,5,8476454;8477934;8477953;8478402;8480803,Ryan Nugent-Hopkins; Leon Draisaitl; Kasperi Kapanen; Connor McDavid; Evan Bouchard,6,35.9,10.03
-STL,5,8480023;8481598;8482089;8482745;8483516,Robert Thomas; Philip Broberg; Jake Neighbours; Mason McTavish; Jimmy Snuggerud,6,27.6,13.04
 SJS,5,8475200;8477505;8484227;8484801;8486103,Dmitry Orlov; Alexander Wennberg; Will Smith; Macklin Celebrini; Ivar Stenberg,6,25.2,14.3
 CHI,5,8474141;8477479;8483493;8483506;8484390,Patrick Kane; Tyler Bertuzzi; Frank Nazar; Sam Rinzel; Roman Kantserov,6,9.5,37.83
 DET,5,8477946;8478042;8479337;8481542;8482078,Dylan Larkin; Viktor Arvidsson; Alex DeBrincat; Moritz Seider; Lucas Raymond,5,32.8,9.14
@@ -26,7 +26,7 @@ LAK,5,8476979;8477960;8478550;8482124;8482155,Erik Gustafsson; Adrian Kempe; Art
 EDM,5,8475786;8477934;8478402;8480803;8481617,Zach Hyman; Leon Draisaitl; Connor McDavid; Evan Bouchard; Vasily Podkolzin,5,17.7,16.95
 TBL,5,8476453;8477404;8478010;8479542;8480426,Nikita Kucherov; Jake Guentzel; Brayden Point; Brandon Hagel; Charle-Edouard D'Astous,5,16.1,18.63
 EDM,5,8475786;8476454;8477934;8478402;8480803,Zach Hyman; Ryan Nugent-Hopkins; Leon Draisaitl; Connor McDavid; Evan Bouchard,5,15.5,19.31
-WPG,5,8476460;8478398;8480014;8480145;8482149,Mark Scheifele; Kyle Connor; Gabriel Vilardi; Neal Pionk; Cole Perfetti,4,47.4,5.06
+WPG,5,8476460;8478398;8480014;8480145;8482149,Mark Scheifele; Kyle Connor; Gabriel Vilardi; Neal Pionk; Cole Perfetti,4,47.6,5.04
 COL,5,8475172;8477492;8480039;8480069;8486171,Nazem Kadri; Nathan MacKinnon; Martin Necas; Cale Makar; T.J. Hughes,4,41.8,5.75
 PHI,5,8481533;8482142;8484142;8484387;8485406,Trevor Zegras; Jamie Drysdale; Denver Barkey; Matvei Michkov; Porter Martone,4,38.5,6.24
 NYR,5,8476459;8476468;8479323;8481604;8482109,Mika Zibanejad; J.T. Miller; Adam Fox; Pavel Dorofeyev; Alexis Lafrenière,4,36.9,6.5
@@ -112,6 +112,7 @@ COL,5,8475754;8475768;8477476;8478038;8486171,Brock Nelson; Jaden Schwartz; Artt
 WSH,5,8471214;8476880;8478440;8479345;8484186,Alex Ovechkin; Tom Wilson; Dylan Strome; Jakob Chychrun; Ryan Leonard,1,9.7,6.2
 WSH,5,8471214;8476880;8478440;8479345;8479400,Alex Ovechkin; Tom Wilson; Dylan Strome; Jakob Chychrun; Pierre-Luc Dubois,1,9.6,6.28
 OTT,5,8480208;8481528;8482116;8483676;8484759,Drake Batherson; Dylan Cozens; Tim Stützle; Stephen Halliday; Carter Yakemchuk,1,9.2,6.52
+WPG,5,8480113;8480145;8482110;8484242;8486025,Alex Iafallo; Neal Pionk; Dawson Mercer; Brayden Yager; Viggo Björck,1,9.0,6.69
 ANA,5,8473986;8475798;8481605;8483445;8484762,Alex Killorn; Mikael Granlund; Jackson LaCombe; Cutter Gauthier; Beckett Sennecke,1,8.7,6.88
 NYR,5,8476459;8476468;8479323;8481789;8482109,Mika Zibanejad; J.T. Miller; Adam Fox; Tye Kartye; Alexis Lafrenière,1,7.9,7.58
 OTT,5,8480208;8481528;8482116;8482667;8484759,Drake Batherson; Dylan Cozens; Tim Stützle; William Eklund; Carter Yakemchuk,1,7.9,7.58
@@ -120,16 +121,15 @@ BOS,5,8479999;8482175;8482511;8483489;8485395,Casey Mittelstadt; JJ Peterka; Mas
 MIN,5,8476399;8477451;8481553;8483525;8483766,Blake Coleman; Ryan Hartman; Bobby Brink; Danila Yurov; David Spacek,1,7.7,7.76
 VAN,5,8481024;8481032;8482079;8483499;8484798,Linus Karlsson; Paul Cotter; Marco Rossi; Liam Ohgren; Zeev Buium,1,7.3,8.24
 PHI,5,8481533;8482142;8482159;8484387;8485406,Trevor Zegras; Jamie Drysdale; Tyson Foerster; Matvei Michkov; Porter Martone,1,7.2,8.31
-WPG,5,8480113;8480145;8482110;8484242;8486025,Alex Iafallo; Neal Pionk; Dawson Mercer; Brayden Yager; Viggo Björck,1,7.2,8.37
 STL,5,8475764;8477402;8481013;8481580;8482745,Cam Fowler; Pavel Buchnevich; Jonatan Berggren; Connor McMichael; Mason McTavish,1,7.1,8.41
 ANA,5,8475798;8481538;8481605;8483445;8484153,Mikael Granlund; Judd Caulfield; Jackson LaCombe; Cutter Gauthier; Leo Carlsson,1,6.9,8.7
 MTL,5,8481540;8481618;8482737;8483457;8483515,Cole Caufield; Alex Newhook; Zachary Bolduc; Lane Hutson; Juraj Slafkovský,1,6.6,9.07
 NJD,5,8477015;8480002;8481559;8481721;8482684,Connor Brown; Nico Hischier; Jack Hughes; Arseny Gritsyuk; Luke Hughes,1,6.5,9.25
 TBL,5,8476453;8477404;8478010;8478519;8480426,Nikita Kucherov; Jake Guentzel; Brayden Point; Anthony Cirelli; Charle-Edouard D'Astous,1,6.2,9.6
 SJS,5,8477505;8484152;8484227;8484801;8484994,Alexander Wennberg; Luca Cagnoni; Will Smith; Macklin Celebrini; Igor Chernyshov,1,6.0,10.06
+STL,5,8477402;8481580;8482077;8482733;8484164,Pavel Buchnevich; Connor McMichael; Dylan Holloway; Logan Mailloux; Dalibor Dvorsky,1,6.0,10.0
 STL,5,8480023;8481598;8482077;8482089;8482745,Robert Thomas; Philip Broberg; Dylan Holloway; Jake Neighbours; Mason McTavish,1,5.7,10.5
 OTT,5,8477444;8478469;8480208;8481528;8482116,Andre Burakovsky; Thomas Chabot; Drake Batherson; Dylan Cozens; Tim Stützle,1,5.6,10.78
-STL,5,8477402;8481580;8482077;8482733;8484164,Pavel Buchnevich; Connor McMichael; Dylan Holloway; Logan Mailloux; Dalibor Dvorsky,1,5.4,11.08
 TOR,5,8476853;8477426;8478458;8484158;8486067,Morgan Rielly; Nick Paul; Jack Roslovic; Easton Cowan; Gavin McKenna,1,5.4,11.21
 CBJ,5,8477497;8477501;8478856;8481716;8483485,Sean Monahan; Valeri Nichushkin; Conor Garland; Dmitri Voronkov; Denton Mateychuk,1,5.3,11.29
 LAK,5,8475692;8476979;8477960;8482124;8482155,Mats Zuccarello; Erik Gustafsson; Adrian Kempe; Quinton Byfield; Alex Laferriere,1,5.3,11.36
@@ -258,6 +258,7 @@ PHI,5,8477989;8478439;8481533;8483460;8484387,Christian Dvorak; Travis Konecny; 
 SEA,5,8477986;8481554;8482858;8484241;8484800,Brandon Montour; Kaapo Kakko; Ryker Evans; Matthew Wood; Berkly Catton,1,0.2,327.27
 SJS,5,8475200;8475726;8478975;8484227;8484801,Dmitry Orlov; Tyler Toffoli; Mason Marchment; Will Smith; Macklin Celebrini,1,0.2,400.0
 VGK,5,8476881;8477447;8478109;8478403;8483890,Tomas Hertl; Shea Theodore; Victor Olofsson; Jack Eichel; Braeden Bowman,1,0.2,240.0
+WPG,5,8480049;8480113;8480145;8482110;8484242,Dylan Samberg; Alex Iafallo; Neal Pionk; Dawson Mercer; Brayden Yager,1,0.2,300.0
 WSH,5,8479385;8480796;8484186;8484873;8484999,Jordan Kyrou; Martin Fehérváry; Ryan Leonard; Cole Hutson; Ilya Protas,1,0.2,257.14
 CHI,5,8474013;8476882;8483493;8483506;8484390,Ian Cole; Teuvo Teravainen; Frank Nazar; Sam Rinzel; Roman Kantserov,1,0.1,900.0
 CHI,5,8478233;8482176;8483450;8483493;8484783,Andrew Mangiapane; Wyatt Kaiser; Ryan Greene; Frank Nazar; Artyom Levshunov,1,0.1,600.0
@@ -295,6 +296,7 @@ OTT,5,8473512;8478469;8480188;8481596;8483676,Claude Giroux; Thomas Chabot; Fabi
 NSH,5,8476869;8477021;8481535;8483524;8486189,Brady Skjei; Alexander Kerfoot; Nils Hoglander; Shane Wright; Vitali Pinchuk,0,6.3,0.0
 MIN,5,8476399;8477451;8480800;8481553;8483525,Blake Coleman; Ryan Hartman; Quinn Hughes; Bobby Brink; Danila Yurov,0,6.2,0.0
 STL,5,8475764;8477402;8481580;8482745;8484164,Cam Fowler; Pavel Buchnevich; Connor McMichael; Mason McTavish; Dalibor Dvorsky,0,6.1,0.0
+UTA,5,8476389;8479343;8481708;8482699;8483431,Vincent Trocheck; Clayton Keller; Zac Jones; Dylan Guenther; Logan Cooley,0,6.0,0.0
 SJS,5,8476885;8477505;8484227;8484801;8486103,Jacob Trouba; Alexander Wennberg; Will Smith; Macklin Celebrini; Ivar Stenberg,0,5.9,0.0
 MIN,5,8478493;8478864;8480800;8481557;8483525,Joel Eriksson Ek; Kirill Kaprizov; Quinn Hughes; Matt Boldy; Danila Yurov,0,5.8,0.0
 CHI,5,8483450;8483493;8483506;8484390;8485391,Ryan Greene; Frank Nazar; Sam Rinzel; Roman Kantserov; Anton Frondell,0,5.7,0.0
@@ -310,9 +312,12 @@ VAN,5,8478444;8479425;8480012;8482055;8482079,Brock Boeser; Filip Hronek; Elias 
 DAL,5,8475794;8478420;8480027;8481581;8484829,Tyler Seguin; Mikko Rantanen; Jason Robertson; Thomas Harley; Justin Hryckowian,0,5.1,0.0
 MTL,5,8480074;8480865;8481523;8481618;8482775,Alexandre Texier; Noah Dobson; Kirby Dach; Alex Newhook; Oliver Kapanen,0,5.1,0.0
 PHI,5,8480220;8481533;8482142;8484387;8485406,Noah Cates; Trevor Zegras; Jamie Drysdale; Matvei Michkov; Porter Martone,0,5.1,0.0
+PIT,5,8471215;8471675;8474578;8475810;8476483,Evgeni Malkin; Sidney Crosby; Erik Karlsson; Bryan Rust; Rickard Rakell,0,5.1,0.0
 STL,5,8475764;8477402;8481580;8482077;8484790,Cam Fowler; Pavel Buchnevich; Connor McMichael; Dylan Holloway; Adam Jiricek,0,5.0,0.0
+MTL,5,8477946;8480018;8481540;8483457;8484984,Dylan Larkin; Nick Suzuki; Cole Caufield; Lane Hutson; Ivan Demidov,0,4.8,0.0
 NYI,5,8477407;8477950;8481601;8484221;8485388,Anthony Duclair; Tony DeAngelo; Simon Holmstrom; Calum Ritchie; Victor Eklund,0,4.8,0.0
 SJS,5,8478975;8480748;8484801;8484806;8486103,Mason Marchment; Kiefer Sherwood; Macklin Celebrini; Sam Dickinson; Ivar Stenberg,0,4.8,0.0
+TBL,5,8474590;8477404;8478010;8480426;8482201,John Carlson; Jake Guentzel; Brayden Point; Charle-Edouard D'Astous; Gage Goncalves,0,4.8,0.0
 BUF,5,8475722;8480064;8482659;8482671;8483468,Jason Zucker; Josh Norris; Josh Doan; Owen Power; Jiri Kulich,0,4.7,0.0
 CHI,5,8483493;8484144;8484390;8484783;8485391,Frank Nazar; Connor Bedard; Roman Kantserov; Artyom Levshunov; Anton Frondell,0,4.7,0.0
 NJD,5,8476462;8477511;8478414;8481721;8482146,Dougie Hamilton; Anthony Mantha; Timo Meier; Arseny Gritsyuk; Luke Evangelista,0,4.7,0.0
@@ -329,16 +334,15 @@ NYI,5,8476292;8477407;8477950;8482476;8485388,Ondrej Palat; Anthony Duclair; Ton
 UTA,5,8475314;8476389;8478507;8479619;8484388,Anders Lee; Vincent Trocheck; John Marino; Michael Carcone; Daniil But,0,4.4,0.0
 LAK,5,8476979;8478550;8482124;8482155;8482160,Erik Gustafsson; Artemi Panarin; Quinton Byfield; Alex Laferriere; Martin Chromiak,0,4.3,0.0
 CGY,5,8476458;8481068;8483495;8484234;8484958,Ryan Strome; Yegor Sharangovich; Simon Nemec; Aydar Suniev; Maxim Tsyplakov,0,4.2,0.0
-PIT,5,8471215;8471675;8474578;8475810;8476483,Evgeni Malkin; Sidney Crosby; Erik Karlsson; Bryan Rust; Rickard Rakell,0,4.2,0.0
 SJS,5,8475726;8478975;8484152;8484994;8485402,Tyler Toffoli; Mason Marchment; Luca Cagnoni; Igor Chernyshov; Michael Misa,0,4.1,0.0
 COL,5,8475172;8476455;8478462;8480069;8481550,Nazem Kadri; Gabriel Landeskog; Nicolas Roy; Cale Makar; Adam Beckman,0,4.0,0.0
 SEA,5,8481554;8482665;8482858;8483524;8484800,Kaapo Kakko; Matty Beniers; Ryker Evans; Shane Wright; Berkly Catton,0,4.0,0.0
 WPG,5,8476460;8478398;8480014;8482149;8483510,Mark Scheifele; Kyle Connor; Gabriel Vilardi; Cole Perfetti; Elias Salomonsson,0,4.0,0.0
 MTL,5,8481523;8481540;8482737;8483457;8483515,Kirby Dach; Cole Caufield; Zachary Bolduc; Lane Hutson; Juraj Slafkovský,0,3.9,0.0
+MTL,5,8480018;8480074;8481540;8483457;8483515,Nick Suzuki; Alexandre Texier; Cole Caufield; Lane Hutson; Juraj Slafkovský,0,3.8,0.0
 OTT,5,8473512;8477444;8478469;8480188;8481596,Claude Giroux; Andre Burakovsky; Thomas Chabot; Fabian Zetterlund; Shane Pinto,0,3.8,0.0
 VAN,5,8480078;8481024;8481032;8483499;8484798,Filip Chytil; Linus Karlsson; Paul Cotter; Liam Ohgren; Zeev Buium,0,3.8,0.0
 CHI,5,8477987;8483493;8483506;8484197;8485391,Ryan Donato; Frank Nazar; Sam Rinzel; Oliver Moore; Anton Frondell,0,3.7,0.0
-MTL,5,8480018;8480074;8481540;8483457;8483515,Nick Suzuki; Alexandre Texier; Cole Caufield; Lane Hutson; Juraj Slafkovský,0,3.7,0.0
 SJS,4,8477505;8484227;8484801;8486103,Alexander Wennberg; Will Smith; Macklin Celebrini; Ivar Stenberg,0,3.7,0.0
 BOS,5,8476854;8479999;8482175;8483489;8485395,Hampus Lindholm; Casey Mittelstadt; JJ Peterka; Fraser Minten; James Hagens,0,3.6,0.0
 ANA,5,8473986;8478366;8483482;8485400;8486052,Alex Killorn; Frank Vatrano; Tristan Luneau; Roger McQueen; Nikita Klepov,0,3.5,0.0
@@ -444,7 +448,6 @@ OTT,5,8473512;8478469;8480208;8481528;8482116,Claude Giroux; Thomas Chabot; Drak
 OTT,5,8473512;8480188;8481596;8483676;8484759,Claude Giroux; Fabian Zetterlund; Shane Pinto; Stephen Halliday; Carter Yakemchuk,0,2.0,0.0
 TBL,5,8474590;8476453;8477404;8478519;8479542,John Carlson; Nikita Kucherov; Jake Guentzel; Anthony Cirelli; Brandon Hagel,0,2.0,0.0
 TBL,5,8475167;8478519;8479542;8480995;8483447,Victor Hedman; Anthony Cirelli; Brandon Hagel; Pontus Holmberg; Conor Geekie,0,2.0,0.0
-UTA,5,8476389;8479343;8481708;8482699;8483431,Vincent Trocheck; Clayton Keller; Zac Jones; Dylan Guenther; Logan Cooley,0,2.0,0.0
 WSH,5,8471214;8477949;8479385;8484873;8484999,Alex Ovechkin; Alex Tuch; Jordan Kyrou; Cole Hutson; Ilya Protas,0,2.0,0.0
 ANA,5,8473986;8478873;8481538;8481754;8483482,Alex Killorn; Troy Terry; Judd Caulfield; Nikita Nesterenko; Tristan Luneau,0,1.9,0.0
 BUF,4,8479420;8480839;8482097;8482659,Tage Thompson; Rasmus Dahlin; Jack Quinn; Josh Doan,0,1.9,0.0
@@ -466,6 +469,7 @@ FLA,5,8477409;8477495;8477933;8479314;8482113,Carter Verhaeghe; Seth Jones; Sam 
 MTL,5,8475184;8480074;8480865;8481540;8482775,Chris Kreider; Alexandre Texier; Noah Dobson; Cole Caufield; Oliver Kapanen,0,1.8,0.0
 PHI,5,8478047;8480015;8482142;8484142;8485406,Michael Bunting; Owen Tippett; Jamie Drysdale; Denver Barkey; Porter Martone,0,1.8,0.0
 PIT,5,8471215;8471675;8474578;8478438;8485414,Evgeni Malkin; Sidney Crosby; Erik Karlsson; Tommy Novak; Ben Kindel,0,1.8,0.0
+PIT,5,8471724;8478438;8482148;8482758;8485414,Kris Letang; Tommy Novak; Hendrix Lapierre; Ville Koivunen; Ben Kindel,0,1.8,0.0
 PIT,5,8471724;8478438;8482475;8482758;8483808,Kris Letang; Tommy Novak; Egor Chinakhov; Ville Koivunen; Andrei Kuzmenko,0,1.8,0.0
 SEA,5,8477919;8477986;8482713;8483497;8484241,Frederick Gaudreau; Brandon Montour; Mackie Samoskevich; Jani Nyman; Matthew Wood,0,1.8,0.0
 SJS,5,8475726;8477505;8484801;8484806;8486103,Tyler Toffoli; Alexander Wennberg; Macklin Celebrini; Sam Dickinson; Ivar Stenberg,0,1.8,0.0
@@ -550,7 +554,6 @@ FLA,5,8477409;8477495;8477933;8480801;8484304,Carter Verhaeghe; Seth Jones; Sam 
 LAK,5,8470621;8474563;8475287;8477942;8482730,Corey Perry; Drew Doughty; Erik Haula; Kevin Fiala; Brandt Clarke,0,1.3,0.0
 LAK,5,8470621;8475287;8478550;8479675;8482730,Corey Perry; Erik Haula; Artemi Panarin; Trevor Moore; Brandt Clarke,0,1.3,0.0
 MIN,5,8477451;8478864;8480800;8481553;8481557,Ryan Hartman; Kirill Kaprizov; Quinn Hughes; Bobby Brink; Matt Boldy,0,1.3,0.0
-MTL,5,8477946;8480018;8481540;8483457;8484984,Dylan Larkin; Nick Suzuki; Cole Caufield; Lane Hutson; Ivan Demidov,0,1.3,0.0
 NJD,5,8478414;8478542;8481559;8482146;8482684,Timo Meier; Evan Rodrigues; Jack Hughes; Luke Evangelista; Luke Hughes,0,1.3,0.0
 NSH,5,8474564;8474600;8475158;8476869;8476887,Steven Stamkos; Roman Josi; Ryan O'Reilly; Brady Skjei; Filip Forsberg,0,1.3,0.0
 NSH,5,8476869;8477021;8481535;8482145;8484241,Brady Skjei; Alexander Kerfoot; Nils Hoglander; Mavrik Bourque; Matthew Wood,0,1.3,0.0
@@ -617,6 +620,7 @@ SJS,5,8475200;8475726;8478975;8484994;8485402,Dmitry Orlov; Tyler Toffoli; Mason
 SJS,5,8475200;8478975;8480748;8484801;8486103,Dmitry Orlov; Mason Marchment; Kiefer Sherwood; Macklin Celebrini; Ivar Stenberg,0,1.1,0.0
 SJS,5,8477505;8478975;8484152;8484227;8484994,Alexander Wennberg; Mason Marchment; Luca Cagnoni; Will Smith; Igor Chernyshov,0,1.1,0.0
 TBL,5,8475167;8476453;8477404;8479542;8482201,Victor Hedman; Nikita Kucherov; Jake Guentzel; Brandon Hagel; Gage Goncalves,0,1.1,0.0
+TBL,5,8476826;8481720;8482655;8483752;8484770,Yanni Gourde; Nick Abruzzese; J.J. Moser; Dominic James; Sam O'Reilly,0,1.1,0.0
 UTA,5,8475314;8476389;8479343;8481708;8482699,Anders Lee; Vincent Trocheck; Clayton Keller; Zac Jones; Dylan Guenther,0,1.1,0.0
 UTA,5,8475314;8477346;8478474;8479619;8484388,Anders Lee; MacKenzie Weegar; Lawson Crouse; Michael Carcone; Daniil But,0,1.1,0.0
 UTA,5,8476389;8478507;8479343;8482699;8483431,Vincent Trocheck; John Marino; Clayton Keller; Dylan Guenther; Logan Cooley,0,1.1,0.0

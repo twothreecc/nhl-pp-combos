@@ -123,6 +123,7 @@ SEA,8482665,Matty Beniers,8474586,Jordan Eberle,2,0,2
 SJS,8475200,Dmitry Orlov,8484801,Macklin Celebrini,2,0,2
 SJS,8486103,Ivar Stenberg,8475200,Dmitry Orlov,2,0,2
 SJS,8486103,Ivar Stenberg,8484801,Macklin Celebrini,2,0,2
+STL,8481598,Philip Broberg,8482089,Jake Neighbours,2,0,2
 TBL,8476453,Nikita Kucherov,8478010,Brayden Point,2,0,2
 TBL,8480426,Charle-Edouard D'Astous,8477404,Jake Guentzel,2,0,2
 TOR,8475166,John Tavares,8479318,Auston Matthews,2,0,2
@@ -431,7 +432,6 @@ STL,8480023,Robert Thomas,8481598,Philip Broberg,1,0,1
 STL,8480023,Robert Thomas,8482077,Dylan Holloway,1,0,1
 STL,8481013,Jonatan Berggren,8477402,Pavel Buchnevich,1,0,1
 STL,8481580,Connor McMichael,8482745,Mason McTavish,1,0,1
-STL,8481598,Philip Broberg,8482089,Jake Neighbours,1,0,1
 STL,8482089,Jake Neighbours,8482745,Mason McTavish,1,0,1
 STL,8482745,Mason McTavish,8480023,Robert Thomas,1,0,1
 STL,8484164,Dalibor Dvorsky,8482077,Dylan Holloway,1,0,1
@@ -475,6 +475,7 @@ WPG,8477938,Haydn Fleury,8480113,Alex Iafallo,1,0,1
 WPG,8478398,Kyle Connor,8482149,Cole Perfetti,1,0,1
 WPG,8480113,Alex Iafallo,8482110,Dawson Mercer,1,0,1
 WPG,8482149,Cole Perfetti,8476460,Mark Scheifele,1,0,1
+WPG,8484242,Brayden Yager,8480049,Dylan Samberg,1,0,1
 WPG,8486025,Viggo Björck,8484242,Brayden Yager,1,0,1
 WSH,8477949,Alex Tuch,8484186,Ryan Leonard,1,0,1
 WSH,8477949,Alex Tuch,8484873,Cole Hutson,1,0,1
@@ -691,6 +692,7 @@ STL,8482077,Dylan Holloway,8483516,Jimmy Snuggerud,0,1,1
 STL,8482089,Jake Neighbours,8481598,Philip Broberg,0,1,1
 STL,8482733,Logan Mailloux,8482077,Dylan Holloway,0,1,1
 STL,8483516,Jimmy Snuggerud,8482077,Dylan Holloway,0,1,1
+STL,8483516,Jimmy Snuggerud,8482089,Jake Neighbours,0,1,1
 STL,8484164,Dalibor Dvorsky,8481013,Jonatan Berggren,0,1,1
 TBL,8476453,Nikita Kucherov,8478519,Anthony Cirelli,0,1,1
 TBL,8476453,Nikita Kucherov,8479542,Brandon Hagel,0,1,1
