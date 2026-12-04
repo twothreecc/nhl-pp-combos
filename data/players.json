@@ -4014,6 +4014,14 @@
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8481163.png"
  },
+ "8481167": {
+  "name": "Brayden Pachal",
+  "position": "D",
+  "teams": [
+   "CGY"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8481167.png"
+ },
  "8481186": {
   "name": "Logan O'Connor",
   "position": "R",
@@ -6847,6 +6855,14 @@
    "WSH"
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8484873.png"
+ },
+ "8484880": {
+  "name": "Tomas Lavoie",
+  "position": "D",
+  "teams": [
+   "UTA"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8484880.png"
  },
  "8484900": {
   "name": "Cooper Black",

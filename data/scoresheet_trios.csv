@@ -20,6 +20,7 @@ TOR,8475166,John Tavares,8478178,Darren Raddysh,8480893,Kirill Marchenko,3
 CAR,8477940,Nikolaj Ehlers,8478427,Sebastian Aho,8480830,Andrei Svechnikov,3
 UTA,8479343,Clayton Keller,8479410,Mikhail Sergachev,8482699,Dylan Guenther,3
 MIN,8478493,Joel Eriksson Ek,8478864,Kirill Kaprizov,8485702,Maxim Shabanov,3
+LAK,8477960,Adrian Kempe,8478550,Artemi Panarin,8482730,Brandt Clarke,3
 TOR,8477939,William Nylander,8479318,Auston Matthews,8480893,Kirill Marchenko,3
 VGK,8475913,Mark Stone,8476881,Tomas Hertl,8478403,Jack Eichel,3
 DET,8478042,Viktor Arvidsson,8481542,Moritz Seider,8482078,Lucas Raymond,3
@@ -32,7 +33,9 @@ VAN,8478444,Brock Boeser,8480012,Elias Pettersson,8483476,Jonathan Lekkerimäki,
 DAL,8478420,Mikko Rantanen,8480027,Jason Robertson,8480036,Miro Heiskanen,3
 VAN,8478444,Brock Boeser,8478498,Jake DeBrusk,8483476,Jonathan Lekkerimäki,3
 EDM,8476454,Ryan Nugent-Hopkins,8477934,Leon Draisaitl,8478402,Connor McDavid,3
+TOR,8478178,Darren Raddysh,8479318,Auston Matthews,8486067,Gavin McKenna,3
 ANA,8475798,Mikael Granlund,8481605,Jackson LaCombe,8483445,Cutter Gauthier,3
+NYR,8476459,Mika Zibanejad,8476468,J.T. Miller,8479323,Adam Fox,3
 VAN,8478444,Brock Boeser,8479425,Filip Hronek,8480012,Elias Pettersson,2
 VGK,8477447,Shea Theodore,8478109,Victor Olofsson,8478403,Jack Eichel,2
 COL,8475754,Brock Nelson,8477476,Artturi Lehkonen,8478038,Devon Toews,2
@@ -44,7 +47,6 @@ UTA,8479410,Mikhail Sergachev,8482699,Dylan Guenther,8483431,Logan Cooley,2
 UTA,8477951,Nick Schmaltz,8482699,Dylan Guenther,8483431,Logan Cooley,2
 SEA,8474586,Jordan Eberle,8476905,Chandler Stephenson,8482259,Bobby McMann,2
 CGY,8480797,Joel Farabee,8482679,Matt Coronato,8484768,Zayne Parekh,2
-LAK,8477960,Adrian Kempe,8478550,Artemi Panarin,8482730,Brandt Clarke,2
 WPG,8477504,Josh Morrissey,8478398,Kyle Connor,8482149,Cole Perfetti,2
 ANA,8475798,Mikael Granlund,8483445,Cutter Gauthier,8484153,Leo Carlsson,2
 VGK,8475913,Mark Stone,8478109,Victor Olofsson,8478403,Jack Eichel,2
@@ -78,10 +80,10 @@ DET,8478042,Viktor Arvidsson,8479337,Alex DeBrincat,8482078,Lucas Raymond,2
 TBL,8476453,Nikita Kucherov,8478010,Brayden Point,8480426,Charle-Edouard D'Astous,2
 CGY,8480797,Joel Farabee,8482679,Matt Coronato,8484860,Matvei Gridin,2
 NSH,8474600,Roman Josi,8475158,Ryan O'Reilly,8476887,Filip Forsberg,2
+NSH,8475158,Ryan O'Reilly,8476539,Jonathan Marchessault,8476887,Filip Forsberg,2
 VAN,8478444,Brock Boeser,8479425,Filip Hronek,8483476,Jonathan Lekkerimäki,2
 WSH,8478440,Dylan Strome,8479345,Jakob Chychrun,8479385,Jordan Kyrou,2
 EDM,8476454,Ryan Nugent-Hopkins,8477953,Kasperi Kapanen,8478402,Connor McDavid,2
-TOR,8478178,Darren Raddysh,8479318,Auston Matthews,8486067,Gavin McKenna,2
 CBJ,8475745,Charlie Coyle,8478460,Zach Werenski,8482660,Kent Johnson,2
 STL,8480023,Robert Thomas,8481598,Philip Broberg,8483516,Jimmy Snuggerud,2
 NSH,8474564,Steven Stamkos,8475158,Ryan O'Reilly,8476887,Filip Forsberg,2
@@ -91,6 +93,7 @@ ANA,8475798,Mikael Granlund,8481605,Jackson LaCombe,8484762,Beckett Sennecke,2
 EDM,8476454,Ryan Nugent-Hopkins,8478402,Connor McDavid,8480803,Evan Bouchard,2
 TOR,8477939,William Nylander,8478178,Darren Raddysh,8479318,Auston Matthews,2
 LAK,8476979,Erik Gustafsson,8477960,Adrian Kempe,8482155,Alex Laferriere,2
+PHI,8477989,Christian Dvorak,8480015,Owen Tippett,8484148,Oliver Bonk,2
 EDM,8475786,Zach Hyman,8478402,Connor McDavid,8480803,Evan Bouchard,2
 VGK,8478109,Victor Olofsson,8478403,Jack Eichel,8478483,Mitch Marner,2
 COL,8475172,Nazem Kadri,8477476,Artturi Lehkonen,8486171,T.J. Hughes,2
@@ -106,7 +109,6 @@ CHI,8474141,Patrick Kane,8483493,Frank Nazar,8483506,Sam Rinzel,2
 COL,8475754,Brock Nelson,8478038,Devon Toews,8486171,T.J. Hughes,2
 CBJ,8478460,Zach Werenski,8482720,Matthew Knies,8484166,Adam Fantilli,2
 STL,8481598,Philip Broberg,8482089,Jake Neighbours,8483516,Jimmy Snuggerud,2
-NYR,8476459,Mika Zibanejad,8476468,J.T. Miller,8479323,Adam Fox,2
 CHI,8474141,Patrick Kane,8477479,Tyler Bertuzzi,8484390,Roman Kantserov,2
 WSH,8479400,Pierre-Luc Dubois,8484186,Ryan Leonard,8484873,Cole Hutson,2
 PIT,8471215,Evgeni Malkin,8478438,Tommy Novak,8482148,Hendrix Lapierre,1
@@ -219,7 +221,6 @@ CBJ,8475745,Charlie Coyle,8482660,Kent Johnson,8484166,Adam Fantilli,1
 TOR,8477939,William Nylander,8478178,Darren Raddysh,8480893,Kirill Marchenko,1
 DAL,8481581,Thomas Harley,8482740,Wyatt Johnston,8484829,Justin Hryckowian,1
 NSH,8474564,Steven Stamkos,8474600,Roman Josi,8476887,Filip Forsberg,1
-NSH,8475158,Ryan O'Reilly,8476539,Jonathan Marchessault,8476887,Filip Forsberg,1
 MIN,8478864,Kirill Kaprizov,8481557,Matt Boldy,8485702,Maxim Shabanov,1
 MIN,8478493,Joel Eriksson Ek,8480800,Quinn Hughes,8485702,Maxim Shabanov,1
 LAK,8476979,Erik Gustafsson,8478550,Artemi Panarin,8482155,Alex Laferriere,1
@@ -291,7 +292,6 @@ COL,8480039,Martin Necas,8480069,Cale Makar,8486171,T.J. Hughes,1
 PIT,8471215,Evgeni Malkin,8482475,Egor Chinakhov,8482758,Ville Koivunen,1
 WPG,8476460,Mark Scheifele,8477938,Haydn Fleury,8482149,Cole Perfetti,1
 WPG,8480113,Alex Iafallo,8484242,Brayden Yager,8486025,Viggo Björck,1
-PHI,8477989,Christian Dvorak,8480015,Owen Tippett,8484148,Oliver Bonk,1
 ANA,8473986,Alex Killorn,8483482,Tristan Luneau,8485400,Roger McQueen,1
 PHI,8477989,Christian Dvorak,8478439,Travis Konecny,8484387,Matvei Michkov,1
 NYI,8475170,Brayden Schenn,8485366,Matthew Schaefer,8485388,Victor Eklund,1
@@ -384,3 +384,9 @@ NYI,8481601,Simon Holmstrom,8484221,Calum Ritchie,8485388,Victor Eklund,1
 BOS,8476374,Sean Kuraly,8479325,Charlie McAvoy,8480355,Mark Kastelic,1
 COL,8476455,Gabriel Landeskog,8480069,Cale Makar,8484258,Sam Malinski,1
 LAK,8482124,Quinton Byfield,8482155,Alex Laferriere,8482730,Brandt Clarke,1
+SJS,8477505,Alexander Wennberg,8478975,Mason Marchment,8484801,Macklin Celebrini,1
+NYR,8476459,Mika Zibanejad,8476468,J.T. Miller,8482109,Alexis Lafrenière,1
+NYR,8479323,Adam Fox,8481789,Tye Kartye,8482109,Alexis Lafrenière,1
+PHI,8482142,Jamie Drysdale,8484142,Denver Barkey,8484387,Matvei Michkov,1
+CAR,8475791,Taylor Hall,8482093,Seth Jarvis,8482809,Jackson Blake,1
+WSH,8477949,Alex Tuch,8484873,Cole Hutson,8484999,Ilya Protas,1

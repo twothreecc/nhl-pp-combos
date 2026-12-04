@@ -32,10 +32,12 @@ BOS,8478401,Pavel Zacha,8479987,Morgan Geekie,1,3,4
 BUF,8480839,Rasmus Dahlin,8479420,Tage Thompson,1,3,4
 EDM,8478402,Connor McDavid,8481617,Vasily Podkolzin,1,3,4
 NJD,8479407,Jesper Bratt,8480002,Nico Hischier,1,3,4
+NYR,8479323,Adam Fox,8476459,Mika Zibanejad,1,3,4
 PHI,8481533,Trevor Zegras,8484387,Matvei Michkov,1,3,4
 UTA,8479343,Clayton Keller,8482699,Dylan Guenther,1,3,4
 WPG,8476460,Mark Scheifele,8482149,Cole Perfetti,1,3,4
 WPG,8482149,Cole Perfetti,8478398,Kyle Connor,1,3,4
+TOR,8478178,Darren Raddysh,8479318,Auston Matthews,0,4,4
 VAN,8478444,Brock Boeser,8480012,Elias Pettersson,0,4,4
 BUF,8482097,Jack Quinn,8479420,Tage Thompson,3,0,3
 LAK,8478550,Artemi Panarin,8482124,Quinton Byfield,3,0,3
@@ -56,6 +58,8 @@ EDM,8478402,Connor McDavid,8477953,Kasperi Kapanen,2,1,3
 EDM,8478402,Connor McDavid,8480803,Evan Bouchard,2,1,3
 MIN,8478864,Kirill Kaprizov,8485702,Maxim Shabanov,2,1,3
 NSH,8474600,Roman Josi,8475158,Ryan O'Reilly,2,1,3
+NYR,8476468,J.T. Miller,8476459,Mika Zibanejad,2,1,3
+PHI,8484142,Denver Barkey,8484387,Matvei Michkov,2,1,3
 SJS,8475200,Dmitry Orlov,8486103,Ivar Stenberg,2,1,3
 TBL,8477404,Jake Guentzel,8474590,John Carlson,2,1,3
 UTA,8479410,Mikhail Sergachev,8482699,Dylan Guenther,2,1,3
@@ -68,7 +72,6 @@ CGY,8480797,Joel Farabee,8480028,Morgan Frost,1,2,3
 COL,8477492,Nathan MacKinnon,8475172,Nazem Kadri,1,2,3
 DAL,8480036,Miro Heiskanen,8478420,Mikko Rantanen,1,2,3
 DET,8478042,Viktor Arvidsson,8482078,Lucas Raymond,1,2,3
-NYR,8479323,Adam Fox,8476459,Mika Zibanejad,1,2,3
 SJS,8484801,Macklin Celebrini,8475726,Tyler Toffoli,1,2,3
 SJS,8484801,Macklin Celebrini,8486103,Ivar Stenberg,1,2,3
 TBL,8474590,John Carlson,8476453,Nikita Kucherov,1,2,3
@@ -79,7 +82,6 @@ ANA,8481605,Jackson LaCombe,8484762,Beckett Sennecke,0,3,3
 CAR,8476906,Shayne Gostisbehere,8478427,Sebastian Aho,0,3,3
 FLA,8477495,Seth Jones,8480801,Brady Tkachuk,0,3,3
 MIN,8478493,Joel Eriksson Ek,8478864,Kirill Kaprizov,0,3,3
-TOR,8478178,Darren Raddysh,8479318,Auston Matthews,0,3,3
 UTA,8479343,Clayton Keller,8479410,Mikhail Sergachev,0,3,3
 VGK,8478483,Mitch Marner,8478109,Victor Olofsson,0,3,3
 ANA,8475798,Mikael Granlund,8484762,Beckett Sennecke,2,0,2
@@ -112,10 +114,12 @@ NJD,8481721,Arseny Gritsyuk,8478414,Timo Meier,2,0,2
 NSH,8476539,Jonathan Marchessault,8475158,Ryan O'Reilly,2,0,2
 NSH,8476887,Filip Forsberg,8474564,Steven Stamkos,2,0,2
 NYI,8481711,Matias Maccelli,8477500,Bo Horvat,2,0,2
+NYR,8476468,J.T. Miller,8482109,Alexis Lafrenière,2,0,2
 NYR,8481604,Pavel Dorofeyev,8476459,Mika Zibanejad,2,0,2
 OTT,8482116,Tim Stützle,8483676,Stephen Halliday,2,0,2
 OTT,8483676,Stephen Halliday,8480188,Fabian Zetterlund,2,0,2
-PHI,8484142,Denver Barkey,8484387,Matvei Michkov,2,0,2
+PHI,8477989,Christian Dvorak,8480015,Owen Tippett,2,0,2
+PHI,8482142,Jamie Drysdale,8484387,Matvei Michkov,2,0,2
 PHI,8485406,Porter Martone,8484142,Denver Barkey,2,0,2
 SEA,8474586,Jordan Eberle,8477955,Jared McCann,2,0,2
 SEA,8474586,Jordan Eberle,8482259,Bobby McMann,2,0,2
@@ -159,14 +163,16 @@ DET,8479337,Alex DeBrincat,8482078,Lucas Raymond,1,1,2
 EDM,8476454,Ryan Nugent-Hopkins,8477953,Kasperi Kapanen,1,1,2
 EDM,8480803,Evan Bouchard,8478402,Connor McDavid,1,1,2
 FLA,8477495,Seth Jones,8479314,Matthew Tkachuk,1,1,2
+LAK,8477960,Adrian Kempe,8478550,Artemi Panarin,1,1,2
 LAK,8478550,Artemi Panarin,8477960,Adrian Kempe,1,1,2
+LAK,8482730,Brandt Clarke,8478550,Artemi Panarin,1,1,2
 MIN,8478864,Kirill Kaprizov,8481557,Matt Boldy,1,1,2
 MIN,8480800,Quinn Hughes,8485702,Maxim Shabanov,1,1,2
 NJD,8479407,Jesper Bratt,8477015,Connor Brown,1,1,2
 NJD,8481721,Arseny Gritsyuk,8478542,Evan Rodrigues,1,1,2
 NSH,8474600,Roman Josi,8476887,Filip Forsberg,1,1,2
-NYR,8476468,J.T. Miller,8476459,Mika Zibanejad,1,1,2
 NYR,8479323,Adam Fox,8481604,Pavel Dorofeyev,1,1,2
+NYR,8479323,Adam Fox,8481789,Tye Kartye,1,1,2
 OTT,8482116,Tim Stützle,8480208,Drake Batherson,1,1,2
 OTT,8483676,Stephen Halliday,8480208,Drake Batherson,1,1,2
 PHI,8477989,Christian Dvorak,8478439,Travis Konecny,1,1,2
@@ -214,6 +220,8 @@ NJD,8482146,Luke Evangelista,8478414,Timo Meier,0,2,2
 NJD,8482684,Luke Hughes,8477015,Connor Brown,0,2,2
 NSH,8474564,Steven Stamkos,8476887,Filip Forsberg,0,2,2
 NSH,8476887,Filip Forsberg,8475158,Ryan O'Reilly,0,2,2
+NYR,8476459,Mika Zibanejad,8482109,Alexis Lafrenière,0,2,2
+PHI,8484148,Oliver Bonk,8480015,Owen Tippett,0,2,2
 PIT,8478438,Tommy Novak,8474578,Erik Karlsson,0,2,2
 SEA,8476905,Chandler Stephenson,8482259,Bobby McMann,0,2,2
 SEA,8478407,Vince Dunn,8474586,Jordan Eberle,0,2,2
@@ -251,6 +259,7 @@ BUF,8482097,Jack Quinn,8475722,Jason Zucker,1,0,1
 BUF,8484145,Zach Benson,8479420,Tage Thompson,1,0,1
 BUF,8484145,Zach Benson,8482097,Jack Quinn,1,0,1
 CAR,8475791,Taylor Hall,8476873,Mark Jankowski,1,0,1
+CAR,8475791,Taylor Hall,8482093,Seth Jarvis,1,0,1
 CAR,8475791,Taylor Hall,8482702,Logan Stankoven,1,0,1
 CAR,8476873,Mark Jankowski,8482100,Alexander Nikishin,1,0,1
 CAR,8476906,Shayne Gostisbehere,8477940,Nikolaj Ehlers,1,0,1
@@ -295,6 +304,7 @@ COL,8475768,Jaden Schwartz,8475754,Brock Nelson,1,0,1
 COL,8475768,Jaden Schwartz,8476455,Gabriel Landeskog,1,0,1
 COL,8476455,Gabriel Landeskog,8480039,Martin Necas,1,0,1
 COL,8477492,Nathan MacKinnon,8480069,Cale Makar,1,0,1
+COL,8478462,Nicolas Roy,8481550,Adam Beckman,1,0,1
 COL,8480039,Martin Necas,8476455,Gabriel Landeskog,1,0,1
 COL,8484258,Sam Malinski,8480069,Cale Makar,1,0,1
 COL,8486171,T.J. Hughes,8475172,Nazem Kadri,1,0,1
@@ -327,7 +337,6 @@ FLA,8477933,Sam Reinhart,8479314,Matthew Tkachuk,1,0,1
 FLA,8480801,Brady Tkachuk,8477932,Aaron Ekblad,1,0,1
 LAK,8475692,Mats Zuccarello,8482124,Quinton Byfield,1,0,1
 LAK,8476979,Erik Gustafsson,8478550,Artemi Panarin,1,0,1
-LAK,8477960,Adrian Kempe,8478550,Artemi Panarin,1,0,1
 LAK,8478550,Artemi Panarin,8477942,Kevin Fiala,1,0,1
 LAK,8479675,Trevor Moore,8470621,Corey Perry,1,0,1
 LAK,8482124,Quinton Byfield,8482155,Alex Laferriere,1,0,1
@@ -362,6 +371,7 @@ NJD,8481721,Arseny Gritsyuk,8480002,Nico Hischier,1,0,1
 NJD,8482146,Luke Evangelista,8480002,Nico Hischier,1,0,1
 NSH,8474564,Steven Stamkos,8476539,Jonathan Marchessault,1,0,1
 NSH,8474564,Steven Stamkos,8484241,Matthew Wood,1,0,1
+NSH,8475158,Ryan O'Reilly,8476539,Jonathan Marchessault,1,0,1
 NSH,8475158,Ryan O'Reilly,8476887,Filip Forsberg,1,0,1
 NSH,8476539,Jonathan Marchessault,8476887,Filip Forsberg,1,0,1
 NSH,8482072,Jack Ahcan,8481535,Nils Hoglander,1,0,1
@@ -377,10 +387,9 @@ NYI,8485366,Matthew Schaefer,8481601,Simon Holmstrom,1,0,1
 NYI,8485388,Victor Eklund,8484221,Calum Ritchie,1,0,1
 NYR,8476459,Mika Zibanejad,8481604,Pavel Dorofeyev,1,0,1
 NYR,8476468,J.T. Miller,8477416,Oliver Bjorkstrand,1,0,1
-NYR,8476468,J.T. Miller,8482109,Alexis Lafrenière,1,0,1
 NYR,8479323,Adam Fox,8476468,J.T. Miller,1,0,1
-NYR,8479323,Adam Fox,8481789,Tye Kartye,1,0,1
 NYR,8481604,Pavel Dorofeyev,8479323,Adam Fox,1,0,1
+NYR,8482109,Alexis Lafrenière,8481789,Tye Kartye,1,0,1
 NYR,8484210,Gabe Perreault,8477416,Oliver Bjorkstrand,1,0,1
 NYR,8484210,Gabe Perreault,8480434,Sean Durzi,1,0,1
 NYR,8484210,Gabe Perreault,8482109,Alexis Lafrenière,1,0,1
@@ -391,13 +400,11 @@ OTT,8482105,Jake Sanderson,8482116,Tim Stützle,1,0,1
 OTT,8482116,Tim Stützle,8481528,Dylan Cozens,1,0,1
 OTT,8482667,William Eklund,8480208,Drake Batherson,1,0,1
 PHI,8477948,Travis Sanheim,8485406,Porter Martone,1,0,1
-PHI,8477989,Christian Dvorak,8480015,Owen Tippett,1,0,1
 PHI,8478047,Michael Bunting,8484387,Matvei Michkov,1,0,1
 PHI,8478439,Travis Konecny,8480015,Owen Tippett,1,0,1
 PHI,8478439,Travis Konecny,8482159,Tyson Foerster,1,0,1
 PHI,8480015,Owen Tippett,8482159,Tyson Foerster,1,0,1
 PHI,8480220,Noah Cates,8481546,Cam York,1,0,1
-PHI,8482142,Jamie Drysdale,8484387,Matvei Michkov,1,0,1
 PHI,8483460,David Jiricek,8485406,Porter Martone,1,0,1
 PHI,8484387,Matvei Michkov,8478439,Travis Konecny,1,0,1
 PHI,8484387,Matvei Michkov,8481533,Trevor Zegras,1,0,1
@@ -423,6 +430,7 @@ SJS,8475200,Dmitry Orlov,8475726,Tyler Toffoli,1,0,1
 SJS,8475200,Dmitry Orlov,8484227,Will Smith,1,0,1
 SJS,8475726,Tyler Toffoli,8478874,Adam Gaudette,1,0,1
 SJS,8475726,Tyler Toffoli,8485402,Michael Misa,1,0,1
+SJS,8477505,Alexander Wennberg,8478975,Mason Marchment,1,0,1
 SJS,8477505,Alexander Wennberg,8486103,Ivar Stenberg,1,0,1
 SJS,8478975,Mason Marchment,8475726,Tyler Toffoli,1,0,1
 SJS,8480748,Kiefer Sherwood,8475726,Tyler Toffoli,1,0,1
@@ -447,6 +455,7 @@ TOR,8478458,Jack Roslovic,8484158,Easton Cowan,1,0,1
 TOR,8479318,Auston Matthews,8480893,Kirill Marchenko,1,0,1
 TOR,8486067,Gavin McKenna,8477939,William Nylander,1,0,1
 TOR,8486067,Gavin McKenna,8478178,Darren Raddysh,1,0,1
+TOR,8486067,Gavin McKenna,8479318,Auston Matthews,1,0,1
 TOR,8486067,Gavin McKenna,8480893,Kirill Marchenko,1,0,1
 UTA,8477951,Nick Schmaltz,8479410,Mikhail Sergachev,1,0,1
 UTA,8479410,Mikhail Sergachev,8479343,Clayton Keller,1,0,1
@@ -482,6 +491,7 @@ WSH,8477949,Alex Tuch,8484873,Cole Hutson,1,0,1
 WSH,8479345,Jakob Chychrun,8484186,Ryan Leonard,1,0,1
 WSH,8479385,Jordan Kyrou,8484186,Ryan Leonard,1,0,1
 WSH,8479385,Jordan Kyrou,8484873,Cole Hutson,1,0,1
+WSH,8484873,Cole Hutson,8477949,Alex Tuch,1,0,1
 WSH,8484873,Cole Hutson,8484999,Ilya Protas,1,0,1
 WSH,8484999,Ilya Protas,8479400,Pierre-Luc Dubois,1,0,1
 WSH,8484999,Ilya Protas,8483491,Ivan Miroshnichenko,1,0,1
@@ -513,6 +523,7 @@ CAR,8478427,Sebastian Aho,8480830,Andrei Svechnikov,0,1,1
 CAR,8480336,Sean Walker,8482702,Logan Stankoven,0,1,1
 CAR,8480830,Andrei Svechnikov,8477940,Nikolaj Ehlers,0,1,1
 CAR,8482093,Seth Jarvis,8476873,Mark Jankowski,0,1,1
+CAR,8482809,Jackson Blake,8482093,Seth Jarvis,0,1,1
 CAR,8484203,Bradly Nadeau,8476873,Mark Jankowski,0,1,1
 CBJ,8477497,Sean Monahan,8482720,Matthew Knies,0,1,1
 CBJ,8477501,Valeri Nichushkin,8478500,Ivan Provorov,0,1,1
@@ -589,7 +600,6 @@ LAK,8482155,Alex Laferriere,8478550,Artemi Panarin,0,1,1
 LAK,8482155,Alex Laferriere,8482124,Quinton Byfield,0,1,1
 LAK,8482730,Brandt Clarke,8470621,Corey Perry,0,1,1
 LAK,8482730,Brandt Clarke,8477960,Adrian Kempe,0,1,1
-LAK,8482730,Brandt Clarke,8478550,Artemi Panarin,0,1,1
 MIN,8476399,Blake Coleman,8483525,Danila Yurov,0,1,1
 MIN,8477451,Ryan Hartman,8480800,Quinn Hughes,0,1,1
 MIN,8478864,Kirill Kaprizov,8478493,Joel Eriksson Ek,0,1,1
@@ -615,6 +625,7 @@ NJD,8482146,Luke Evangelista,8476462,Dougie Hamilton,0,1,1
 NJD,8482684,Luke Hughes,8480002,Nico Hischier,0,1,1
 NSH,8474564,Steven Stamkos,8475158,Ryan O'Reilly,0,1,1
 NSH,8474600,Roman Josi,8476539,Jonathan Marchessault,0,1,1
+NSH,8476887,Filip Forsberg,8476539,Jonathan Marchessault,0,1,1
 NSH,8476887,Filip Forsberg,8484241,Matthew Wood,0,1,1
 NSH,8477021,Alexander Kerfoot,8481535,Nils Hoglander,0,1,1
 NYI,8475170,Brayden Schenn,8477500,Bo Horvat,0,1,1
@@ -625,7 +636,6 @@ NYI,8481601,Simon Holmstrom,8484221,Calum Ritchie,0,1,1
 NYI,8481711,Matias Maccelli,8475170,Brayden Schenn,0,1,1
 NYI,8482476,Emil Heineman,8485388,Victor Eklund,0,1,1
 NYI,8485366,Matthew Schaefer,8485388,Victor Eklund,0,1,1
-NYR,8476459,Mika Zibanejad,8482109,Alexis Lafrenière,0,1,1
 NYR,8477416,Oliver Bjorkstrand,8481789,Tye Kartye,0,1,1
 NYR,8479323,Adam Fox,8477416,Oliver Bjorkstrand,0,1,1
 NYR,8481604,Pavel Dorofeyev,8482109,Alexis Lafrenière,0,1,1
@@ -655,7 +665,6 @@ PHI,8482142,Jamie Drysdale,8485406,Porter Martone,0,1,1
 PHI,8482159,Tyson Foerster,8478439,Travis Konecny,0,1,1
 PHI,8482159,Tyson Foerster,8480015,Owen Tippett,0,1,1
 PHI,8483460,David Jiricek,8482159,Tyson Foerster,0,1,1
-PHI,8484148,Oliver Bonk,8480015,Owen Tippett,0,1,1
 PHI,8485406,Porter Martone,8484387,Matvei Michkov,0,1,1
 PIT,8471215,Evgeni Malkin,8476483,Rickard Rakell,0,1,1
 PIT,8471215,Evgeni Malkin,8482475,Egor Chinakhov,0,1,1
@@ -681,6 +690,7 @@ SJS,8478975,Mason Marchment,8475200,Dmitry Orlov,0,1,1
 SJS,8484152,Luca Cagnoni,8484227,Will Smith,0,1,1
 SJS,8484227,Will Smith,8475726,Tyler Toffoli,0,1,1
 SJS,8484801,Macklin Celebrini,8475200,Dmitry Orlov,0,1,1
+SJS,8484801,Macklin Celebrini,8478975,Mason Marchment,0,1,1
 SJS,8485402,Michael Misa,8484801,Macklin Celebrini,0,1,1
 SJS,8485402,Michael Misa,8486103,Ivar Stenberg,0,1,1
 STL,8477402,Pavel Buchnevich,8482745,Mason McTavish,0,1,1
@@ -743,4 +753,5 @@ WSH,8480313,Logan Thompson,8484186,Ryan Leonard,0,1,1
 WSH,8484186,Ryan Leonard,8484999,Ilya Protas,0,1,1
 WSH,8484873,Cole Hutson,8479385,Jordan Kyrou,0,1,1
 WSH,8484873,Cole Hutson,8479400,Pierre-Luc Dubois,0,1,1
+WSH,8484999,Ilya Protas,8477949,Alex Tuch,0,1,1
 WSH,8484999,Ilya Protas,8484186,Ryan Leonard,0,1,1
