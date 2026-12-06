@@ -4327,6 +4327,14 @@
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8481582.png"
  },
+ "8481592": {
+  "name": "Jakob Pelletier",
+  "position": "L",
+  "teams": [
+   "TBL"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8481592.png"
+ },
  "8481593": {
   "name": "Jayden Struble",
   "position": "D",
@@ -5019,6 +5027,14 @@
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482201.png"
  },
+ "8482209": {
+  "name": "Rory Kerins",
+  "position": "C",
+  "teams": [
+   "CGY"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/CGY/8482209.png"
+ },
  "8482213": {
   "name": "Riley Duran",
   "position": "C",
@@ -5234,6 +5250,14 @@
    "MIN"
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MIN/8482661.png"
+ },
+ "8482663": {
+  "name": "Dylan Duke",
+  "position": "L",
+  "teams": [
+   "TBL"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8482663.png"
  },
  "8482665": {
   "name": "Matty Beniers",
@@ -5491,6 +5515,14 @@
    "MTL"
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/MTL/8482775.png"
+ },
+ "8482783": {
+  "name": "Aleksei Kolosov",
+  "position": "G",
+  "teams": [
+   "PHI"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482783.png"
  },
  "8482784": {
   "name": "Zach Dean",
@@ -6935,6 +6967,14 @@
    "SJS"
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8484994.png"
+ },
+ "8484996": {
+  "name": "Ilya Nabokov",
+  "position": "G",
+  "teams": [
+   "COL"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484996.png"
  },
  "8484999": {
   "name": "Ilya Protas",

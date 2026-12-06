@@ -114,3 +114,5 @@ game_id,team,period,time,state,strength,expected,found,on_ice,scoresheet_not_on_
 2026020449,NJD,2,04:46,EV,5v5,5,5,Nico Hischier; Declan Chisholm; Arseny Gritsyuk; Luke Evangelista; Anton Silaev,Jonas Siegenthaler,api
 2026020450,COL,1,05:16,EV,5v5,5,5,Brent Burns; Nazem Kadri; Gabriel Landeskog; Logan O'Connor; Sam Malinski,Parker Kelly,api
 2026020456,EDM,3,08:39,EV,5v5,5,5,Ryan Nugent-Hopkins; Connor Murphy; Kasperi Kapanen; Connor McDavid; Ryan Shea,Evan Bouchard; Leon Draisaitl,api
+2026020471,TOR,3,07:07,EV,5v5,5,5,Oliver Ekman-Larsson; Morgan Rielly; Teddy Blueger; Brandon Duhaime; Zack MacEwen,Dakota Mermis,api
+2026020474,LAK,1,00:43,EV,5v5,5,5,Drew Doughty; Erik Haula; Joel Armia; Trevor Moore; Mikey Anderson,Brian Dumoulin; Brandt Clarke,api
