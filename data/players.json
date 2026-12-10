@@ -567,6 +567,14 @@
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8475764.png"
  },
+ "8475765": {
+  "name": "Vladimir Tarasenko",
+  "position": "R",
+  "teams": [
+   "NYR"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8475765.png"
+ },
  "8475768": {
   "name": "Jaden Schwartz",
   "position": "L",
@@ -1360,6 +1368,14 @@
    "UTA"
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/UTA/8477220.png"
+ },
+ "8477320": {
+  "name": "Anton Blidh",
+  "position": "L",
+  "teams": [
+   "NYR"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8477320.png"
  },
  "8477335": {
   "name": "Kyle Burroughs",
@@ -2818,6 +2834,14 @@
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8479361.png"
  },
+ "8479362": {
+  "name": "Riley Tufte",
+  "position": "L",
+  "teams": [
+   "NJD"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8479362.png"
+ },
  "8479365": {
   "name": "Trent Frederic",
   "position": "C",
@@ -3787,6 +3811,14 @@
    "TOR"
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8480870.png"
+ },
+ "8480873": {
+  "name": "Rasmus Sandin",
+  "position": "D",
+  "teams": [
+   "WSH"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8480873.png"
  },
  "8480876": {
   "name": "Curtis Douglas",
@@ -5484,6 +5516,22 @@
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8482758.png"
  },
+ "8482759": {
+  "name": "Viljami Marjala",
+  "position": "L",
+  "teams": [
+   "EDM"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/EDM/8482759.png"
+ },
+ "8482762": {
+  "name": "Simon Edvinsson",
+  "position": "D",
+  "teams": [
+   "DET"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482762.png"
+ },
  "8482765": {
   "name": "Isak Rosen",
   "position": "R",
@@ -5699,6 +5747,14 @@
    "VAN"
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8483395.png"
+ },
+ "8483397": {
+  "name": "Marc McLaughlin",
+  "position": "C",
+  "teams": [
+   "NJD"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8483397.png"
  },
  "8483398": {
   "name": "Declan Carlile",
@@ -6640,6 +6696,14 @@
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8484305.png"
  },
+ "8484310": {
+  "name": "Tristan Allard",
+  "position": "L",
+  "teams": [
+   "TBL"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8484310.png"
+ },
  "8484321": {
   "name": "Nikolas Matinpalo",
   "position": "D",
@@ -6872,6 +6936,14 @@
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8484829.png"
  },
+ "8484834": {
+  "name": "Ben Steeves",
+  "position": "L",
+  "teams": [
+   "NJD"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NJD/8484834.png"
+ },
  "8484859": {
   "name": "Stian Solberg",
   "position": "D",
@@ -7007,6 +7079,14 @@
    "NYI"
   ],
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8485366.png"
+ },
+ "8485385": {
+  "name": "Braeden Cootes",
+  "position": "C",
+  "teams": [
+   "VAN"
+  ],
+  "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VAN/8485385.png"
  },
  "8485388": {
   "name": "Victor Eklund",
