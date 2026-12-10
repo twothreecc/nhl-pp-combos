@@ -39,6 +39,7 @@ A goal-by-goal Monte Carlo of a game that gives the joint distribution of every 
     --home-xg 3.5 --away-xg 2.8 --book +250                    # one parlay, scaled to market team totals
 .venv/bin/python model/backtest.py --season 20252026           # out-of-sample check
 .venv/bin/python model/check_lineups.py                        # saved lineup projections against who played
+.venv/bin/python model/tonight.py                              # price every teammate pair on today's slate for the dashboard
 ```
 
 Lineups come from [Daily Faceoff](https://www.dailyfaceoff.com): each team's line-combinations page (lines, pairs, PP and PK units, injuries) and the starting-goalies page (starter and whether it's Confirmed, Likely or Unconfirmed). If Daily Faceoff can't be read, or with `--lineups last`, the pricer uses each team's last game and its most frequent recent starter. For late news, edit `model/overrides.txt` (it applies only on the date in its first line):
@@ -61,6 +62,7 @@ Every projection is saved to `data/lineups/{date}/{TEAM}.json`; `check_lineups.p
 | `model/price.py` | Prices player, team-win and game-total legs and their parlay |
 | `model/backtest.py` | Prices each game of a season with only earlier data and scores the results |
 | `model/check_lineups.py` | Scores saved lineup projections against the real lineups |
+| `model/tonight.py` | Prices every teammate pair on a day's slate ("both get a point", calibrated) into `site/tonight.json`, shown as the dashboard's Fair tonight column |
 
 **Backtest, 2025–26** (every game, tuned on 2024–25 only):
 

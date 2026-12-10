@@ -112,6 +112,7 @@ h2 small { color: var(--muted); font-weight: 400; font-size: 12.5px; margin-left
 .card .nm { font-size: 20px; font-weight: 700; }
 .card .meta { color: var(--muted); }
 footer { color: var(--muted); font-size: 12px; padding: 28px 0 40px; }
+.stale { color: var(--accent); font-weight: 600; }
 .loading { padding: 60px 0; text-align: center; color: var(--muted); }
 </style>
 </head>
@@ -165,9 +166,15 @@ let P = {};       // id -> {name, pos, head}
 const S = { team: "", strength: "", from: "", to: "", pos: "", min: DEFAULT_MIN,
             tab: "boards", board: "op", sort: {}, graphMode: "sheet", player: null, limit: 50 };
 let A;            // current aggregates
+let T = null;     // tonight.json: {date, games, pairs: Map key -> calibrated chance both get a point}
 
 // ---------- data ----------
-fetch("data.json").then(r => r.json()).then(init).catch(e => {
+// tonight.json is optional: without it the Fair tonight column just shows dashes
+const tonight = fetch("tonight.json").then(r => r.ok ? r.json() : null).catch(() => null);
+Promise.all([fetch("data.json").then(r => r.json()), tonight]).then(([data, t]) => {
+  if (t) T = { ...t, pairs: new Map(t.pairs.map(([team, a, b, p]) => [key(team, [a, b]), p])) };
+  init(data);
+}).catch(e => {
   $("#view").innerHTML = `<div class="empty">Couldn't load data.json (${esc(e.message)})</div>`;
 });
 
@@ -181,7 +188,8 @@ function init(data) {
   D.minDate = dates[0]; D.maxDate = dates[dates.length - 1];
 
   $("#season").textContent = D.meta.season.slice(0, 4) + "–" + D.meta.season.slice(6);
-  $("#stamp").innerHTML = `Data through <b>${esc(longDate(D.meta.through))}</b> · <b>${D.meta.games}</b> games processed`;
+  $("#stamp").innerHTML = `Data through <b>${esc(longDate(D.meta.through))}</b> · <b>${D.meta.games}</b> games processed`
+    + (T ? ` · Fair tonight priced for <b>${esc(longDate(T.date))}</b> (${T.games.length} games)${T.date !== localDate() ? ' <span class="stale">not today</span>' : ""}` : "");
   const teams = [...new Set(D.toi.map(t => t.team).concat(D.goals.map(g => g.team)))].sort();
   $("#fTeam").insertAdjacentHTML("beforeend", teams.map(t => `<option>${t}</option>`).join(""));
   $("#fStrength").innerHTML = STRENGTHS.map(([v, l]) => `<button data-v="${v}">${l}</button>`).join("");
@@ -189,6 +197,11 @@ function init(data) {
   bind();
   syncControls();
   update();
+}
+
+function localDate() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
 
 function longDate(d) {
@@ -335,11 +348,17 @@ const teamCol = { key: "team", label: "Team", fmt: r => teamChip(r.team) };
 const playersCol = (label = "Players") => ({ key: "ids", label, cls: "players", sortVal: r => P[r.ids[0]]?.name || "", fmt: r => r.ids.map(id => pname(r.team, id)).join("") });
 const p1 = { key: "p1", label: "Player", sortVal: r => P[r.ids[0]]?.name || "", fmt: r => pname(r.team, r.ids[0]) };
 const p2 = { key: "p2", label: "Player", sortVal: r => P[r.ids[1]]?.name || "", fmt: r => pname(r.team, r.ids[1]) };
+const american = p => p >= 0.5 ? String(Math.round(-100 * p / (1 - p))) : "+" + Math.round(100 * (1 - p) / p);
+const fairP = (team, ids) => T?.pairs.get(key(team, ids.slice().sort((a, b) => a - b)));
+const fairCol = (idsOf = r => r.ids) => ({ key: "fair", label: "Fair tonight", num: true,
+  sortVal: r => fairP(r.team, idsOf(r)) ?? -1,
+  fmt: r => { const p = fairP(r.team, idsOf(r)); return p ? `<span title="${(100 * p).toFixed(1)}% both get a point">${american(p)}</span>` : "–"; } });
+const fairNote = () => T ? ` Fair tonight: the model's fair odds that both players record a point (any strength) in their ${esc(longDate(T.date))} game, keeping ${Math.round(100 * T.corrKeep)}% of the simulated correlation as the backtest supports. A dash means the team isn't playing or a player isn't in the projected lineup. Hover for the chance.` : "";
 const minFilter = rows => rows.filter(r => r.secs >= S.min * 60 && anyPos(r.ids));
 
 const BOARDS = {
   sp: { label: "Scoresheet pairs", note: "Two players who both appear on the scoresheet (goal or assist) of the same PP goal. PP min = time on the ice together on the PP.",
-        rows: () => minFilter(A.sp), cols: () => [teamCol, p1, p2, goalsCol, toiCol, rateCol] },
+        rows: () => minFilter(A.sp), cols: () => [teamCol, p1, p2, goalsCol, toiCol, rateCol, fairCol()], fair: true },
   tr: { label: "Scoresheet trios", note: "Scorer and both assisters on the same PP goal, in any order.",
         rows: () => minFilter(A.tr), cols: () => [teamCol, playersCol(), goalsCol, toiCol, rateCol] },
   su: { label: "Setup connections", note: "Who sets up whom: assist → goal. A1 = primary assist, A2 = secondary.",
@@ -347,9 +366,9 @@ const BOARDS = {
           { key: "p1", label: "Passer", sortVal: r => P[r.ids[0]]?.name || "", fmt: r => pname(r.team, r.ids[0]) },
           { key: "p2", label: "→ Scorer", sortVal: r => P[r.ids[1]]?.name || "", fmt: r => pname(r.team, r.ids[1]) },
           { key: "a1", label: "A1", num: true }, { key: "a2", label: "A2", num: true },
-          { ...goalsCol, label: "Total" }, toiCol, { ...rateCol, label: "Per 60" }] },
+          { ...goalsCol, label: "Total" }, toiCol, { ...rateCol, label: "Per 60" }, fairCol()], fair: true },
   op: { label: "On-ice pairs", note: "Two skaters on the ice for the scoring team when a PP goal went in, whether or not they got a point.",
-        rows: () => minFilter(A.op), cols: () => [teamCol, p1, p2, { ...goalsCol, label: "GF" }, toiCol, { ...rateCol, label: "GF/60" }] },
+        rows: () => minFilter(A.op), cols: () => [teamCol, p1, p2, { ...goalsCol, label: "GF" }, toiCol, { ...rateCol, label: "GF/60" }, fairCol()], fair: true },
   ou: { label: "On-ice units", note: "The full set of skaters on the ice. Line changes split a unit's time, so units reach the minimum more slowly than pairs; lower it to see more.",
         rows: () => minFilter(A.ou), cols: () => [teamCol, playersCol("Unit"), { ...goalsCol, label: "GF" }, toiCol, { ...rateCol, label: "GF/60" }] },
 };
@@ -372,7 +391,7 @@ function render() {
 function viewBoards() {
   const b = BOARDS[S.board];
   return `<div class="sub">${Object.entries(BOARDS).map(([k, x]) => `<button data-board="${k}" class="${k === S.board ? "on" : ""}">${x.label}</button>`).join("")}</div>
-    <div class="note">${b.note}${S.min ? ` Showing combos with at least ${S.min} PP minutes together.` : ""}</div>
+    <div class="note">${b.note}${b.fair ? fairNote() : ""}${S.min ? ` Showing combos with at least ${S.min} PP minutes together.` : ""}</div>
     ${table(S.board, b.cols(), b.rows(), { empty: S.min ? `Nothing with ${S.min}+ PP minutes together. Lower the minimum to see smaller samples.` : undefined })}`;
 }
 
@@ -461,7 +480,7 @@ function viewPlayer() {
     { key: "id", label: "Teammate", sortVal: r => P[r.id]?.name || "", fmt: r => pname(team, r.id) },
     { key: "sheet", label: "Scoresheet G", num: true },
     { key: "goals", label: "On-ice GF", num: true, fmt: (r, max) => `${r.ice}<span class="bar" style="width:${Math.round(36 * r.ice / max)}px"></span>` },
-    toiCol, { ...rateCol, label: "GF/60" },
+    toiCol, { ...rateCol, label: "GF/60" }, fairCol(r => [id, r.id]),
     { key: "to", label: "Assists to", num: true }, { key: "from", label: "Assists from", num: true }];
   return `${search}
     <div class="panel card">
@@ -475,6 +494,7 @@ function viewPlayer() {
       <div class="kpi"><div class="l">PP points / 60</div><div class="v">${fmtRate(me.pts, me.secs)}</div><div class="s">individual rate</div></div>
     </div>
     <h2>Most frequent partners<small>on ${esc(team)}, current filters</small></h2>
+    ${T ? `<div class="note">${fairNote().trim()}</div>` : ""}
     ${table("partners", cols, rows, { all: true, empty: "No PP partners under these filters." })}`;
 }
 
